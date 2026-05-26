@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Truecraft: Stop the bleed, unify operations | BigChange</title>
+    <meta name="description" content="A tailored proposal for Truecraft. Centralise three acquisitions, fix the skill-based scheduling bottleneck, and replace Jobber, Simpro, and Tradify with one platform.">
+    <meta name="author" content="Emilio Lavia, BigChange">
+    
+    <meta property="og:title" content="Truecraft & BigChange: Unify Operations">
+    <meta property="og:description" content="A blueprint to consolidate Birmingham, Bristol, and Manchester under one high-margin operational centre.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://placehold.co/800x400?text=Truecraft+Proposal&bg=0A2240&text_color=FFFFFF">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,500;8..144,700;8..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+    
+<style>
+/* ----------------------------------------------------------------
+   Brand tokens — BigChange brand guidelines
+   ---------------------------------------------------------------- */
+:root {
+  --bc-energy-blue: #0072CE;
+  --bc-energy-blue-dark: #005bb5;
+  --bc-navy: #0A2240;
+  --bc-navy-soft: #142b4d;
+  --bc-green: #28E289;
+  --bc-orange: #FF6B00;
+  --bc-light-grey: #F4F4F4;
+  --bc-charcoal: #282922;
+  --bc-white: #FFFFFF;
+  --bc-rule: #e5e7eb;
+
+  --font-heading: "Roboto Flex", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --shadow-sm: 0 1px 2px rgba(10, 34, 64, 0.06), 0 1px 3px rgba(10, 34, 64, 0.04);
+  --shadow-md: 0 4px 10px -2px rgba(10, 34, 64, 0.08), 0 2px 4px -2px rgba(10, 34, 64, 0.05);
+  --shadow-lg: 0 18px 38px -12px rgba(10, 34, 64, 0.22), 0 6px 12px -6px rgba(10, 34, 64, 0.10);
+
+  --container: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--bc-charcoal);
+  background: var(--bc-white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--bc-energy-blue); text-decoration: none; transition: color .2s var(--ease); }
+a:hover { color: var(--bc-energy-blue-dark); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--bc-navy);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 700;
+}
+h1 { font-size: clamp(2.1rem, 4.4vw, 3.4rem); font-weight: 800; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.4rem); }
+h3 { font-size: 1.25rem; }
+h4 { font-size: 1.05rem; font-weight: 600; }
+p { margin: 0; }
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal; font-style: normal; line-height: 1;
+  letter-spacing: normal; text-transform: none; display: inline-block;
+  white-space: nowrap; word-wrap: normal; direction: ltr;
+  -webkit-font-feature-settings: 'liga'; -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--bc-energy-blue); color: var(--bc-white); }
+
+/* Layout primitives */
+.container { max-width: var(--container); margin: 0 auto; padding: 0 28px; }
+section { padding: clamp(64px, 9vw, 110px) 0; }
+.section-bg-light { background: var(--bc-light-grey); }
+.section-bg-navy { background: var(--bc-navy); color: var(--bc-white); }
+.section-bg-navy h2, .section-bg-navy h3, .section-bg-navy h4 { color: var(--bc-white); }
+
+.eyebrow {
+  display: inline-block; font-family: var(--font-body); font-size: 0.78rem;
+  font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--bc-energy-blue); margin-bottom: 14px;
+}
+.section-bg-navy .eyebrow { color: var(--bc-green); }
+
+.lede { font-size: 1.15rem; color: #4b5563; max-width: 720px; line-height: 1.6; }
+.section-bg-navy .lede { color: rgba(255,255,255,0.78); }
+
+.section-head { max-width: 760px; margin-bottom: 56px; }
+.section-head h2 { margin-bottom: 14px; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-body); font-weight: 700; font-size: 0.98rem;
+  padding: 14px 24px; border-radius: var(--radius-sm); border: 1px solid transparent;
+  cursor: pointer; transition: all .25s var(--ease); text-decoration: none; letter-spacing: -0.005em;
+}
+.btn-primary { background: var(--bc-energy-blue); color: var(--bc-white); box-shadow: 0 4px 14px -4px rgba(0, 114, 206, 0.45); }
+.btn-primary:hover { background: var(--bc-energy-blue-dark); color: var(--bc-white); transform: translateY(-1px); }
+.btn-green { background: var(--bc-green); color: var(--bc-navy); }
+.btn-green:hover { background: #1fc878; color: var(--bc-navy); transform: translateY(-1px); }
+.btn-ghost { background: transparent; color: var(--bc-white); border-color: rgba(255,255,255,0.35); }
+.btn-ghost:hover { background: var(--bc-white); color: var(--bc-navy); }
+.btn .arrow { transition: transform .25s var(--ease); }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* Hero */
+#hero {
+  background:
+    radial-gradient(1000px 600px at 100% 0%, rgba(0, 114, 206, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 0% 100%, rgba(40, 226, 137, 0.08), transparent 60%),
+    var(--bc-navy);
+  color: var(--bc-white); padding: clamp(64px, 8vw, 100px) 0; position: relative; overflow: hidden;
+}
+#hero h1, #hero p { color: var(--bc-white); }
+.hero-logos { display: flex; align-items: center; gap: 22px; margin-bottom: 44px; flex-wrap: wrap; }
+.hero-logos img { height: 44px; }
+.hero-logos .prospect-logo { font-family: var(--font-heading); font-size: 2rem; font-weight: 800; color: white; letter-spacing: -1px; }
+.hero-logos .divider { width: 1px; height: 32px; background: rgba(255,255,255,0.25); }
+.hero-tagline {
+  display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px;
+  background: rgba(40, 226, 137, 0.12); border: 1px solid rgba(40, 226, 137, 0.3);
+  border-radius: 100px; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.04em;
+  color: var(--bc-green); margin-bottom: 28px;
+}
+.hero-tagline .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--bc-green); box-shadow: 0 0 0 4px rgba(40, 226, 137, 0.18); }
+#hero h1 { max-width: 920px; margin-bottom: 28px; }
+#hero h1 .highlight { color: var(--bc-green); }
+#hero .hero-subhead { font-size: clamp(1.05rem, 1.6vw, 1.2rem); max-width: 760px; color: rgba(255,255,255,0.82); margin-bottom: 40px; line-height: 1.6; }
+.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 56px; }
+
+.video-frame { max-width: 880px; margin: 0 auto; border-radius: var(--radius-lg); overflow: hidden; box-shadow: 0 30px 60px -20px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.06); background: #000; }
+.video-frame .ratio { position: relative; padding-bottom: 56.25%; height: 0; }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-caption { text-align: center; font-size: 0.88rem; color: rgba(255,255,255,0.55); margin-top: 18px; letter-spacing: 0.04em; }
+
+/* Current vs Future */
+.split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; position: relative; }
+.split-grid::before { content: ""; position: absolute; left: 50%; top: 12%; bottom: 12%; width: 1px; background: var(--bc-rule); transform: translateX(-0.5px); }
+.state-card { padding: 36px 32px; border-radius: var(--radius-md); background: var(--bc-white); border: 1px solid var(--bc-rule); position: relative; }
+.state-card .state-label {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-body);
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  padding: 5px 11px; border-radius: 100px; margin-bottom: 24px;
+}
+.state-card.current .state-label { background: rgba(255, 107, 0, 0.1); color: var(--bc-orange); }
+.state-card.future .state-label { background: rgba(40, 226, 137, 0.14); color: #15a05f; }
+.state-card h3 { font-size: 1.5rem; margin-bottom: 22px; color: var(--bc-navy); }
+.state-card ul { list-style: none; }
+.state-card li { padding-left: 28px; position: relative; margin-bottom: 18px; font-size: 0.98rem; line-height: 1.55; }
+.state-card li:last-child { margin-bottom: 0; }
+.state-card li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 14px; border-radius: 4px; }
+.state-card.current li::before { background: rgba(255, 107, 0, 0.12); border: 2px solid var(--bc-orange); }
+.state-card.future li::before { background: var(--bc-green); }
+.state-card li strong { color: var(--bc-navy); }
+
+/* Pain → Solution → Outcome */
+.psoblock { display: grid; grid-template-columns: 80px 1fr; gap: 36px; padding: 44px 0; border-top: 1px solid var(--bc-rule); align-items: start; }
+.psoblock:last-child { border-bottom: 1px solid var(--bc-rule); }
+.psoblock .num { font-family: var(--font-heading); font-size: 3rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1; color: var(--bc-energy-blue); font-feature-settings: "tnum"; }
+.psoblock-body h3 { font-size: 1.45rem; margin-bottom: 16px; color: var(--bc-navy); max-width: 720px; }
+.psoblock-body p { font-size: 1.02rem; line-height: 1.65; max-width: 760px; margin-bottom: 14px; color: #3f4252; }
+.psoblock-body p:last-child { margin-bottom: 0; }
+.outcome {
+  display: inline-flex; align-items: center; gap: 10px; background: rgba(40, 226, 137, 0.12);
+  border-left: 3px solid var(--bc-green); padding: 12px 18px; border-radius: 0 6px 6px 0;
+  margin-top: 10px; font-weight: 600; color: var(--bc-navy); font-size: 0.97rem;
+}
+
+/* Inline pull-quote */
+.inline-quote { margin-top: 24px; padding: 28px 32px; background: var(--bc-light-grey); border-left: 4px solid var(--bc-energy-blue); border-radius: 0 var(--radius-md) var(--radius-md) 0; max-width: 760px; }
+.inline-quote .quote-text { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 500; line-height: 1.4; color: var(--bc-navy); margin-bottom: 14px; letter-spacing: -0.01em; }
+.inline-quote .quote-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.inline-quote .quote-meta .who { font-size: 0.92rem; color: #4b5563; }
+.inline-quote .quote-meta .who strong { color: var(--bc-navy); }
+.inline-quote .stat-pill { display: inline-flex; align-items: center; gap: 6px; background: var(--bc-navy); color: var(--bc-white); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; padding: 6px 12px; border-radius: 100px; }
+
+/* Platform Features header + AI banner */
+#platform-features { background-color: #eef2f6; border-top: 1px solid var(--bc-rule); border-bottom: 1px solid var(--bc-rule); padding-top: 80px; padding-bottom: 90px; }
+.hub-header-row { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; margin-bottom: 48px; }
+.hub-header-row .section-head { margin-bottom: 0; }
+.ai-banner { background: linear-gradient(135deg, var(--bc-navy) 0%, #142b4d 100%); color: white; padding: 24px 32px; border-radius: var(--radius-md); display: flex; align-items: center; gap: 24px; box-shadow: var(--shadow-lg); }
+.ai-banner .ai-icon { width: 56px; height: 56px; background: rgba(40, 226, 137, 0.15); color: var(--bc-green); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(40, 226, 137, 0.3); }
+.ai-banner .ai-icon .material-symbols-outlined { font-size: 32px; }
+
+/* Interactive grid explorer */
+.platform-explorer { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 28px; align-items: start; }
+.explorer-detail { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 44px 40px; box-shadow: var(--shadow-sm); min-height: 360px; display: flex; flex-direction: column; justify-content: center; position: sticky; top: 24px; }
+#feature-display-content { transition: opacity .25s ease; }
+#feature-display-content .detail-icon { width: 62px; height: 62px; border-radius: 14px; background: rgba(0, 114, 206, 0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+#feature-display-content .detail-icon .material-symbols-outlined { font-size: 34px; color: var(--bc-energy-blue); }
+#feature-display-content h3 { font-size: 1.5rem; margin-bottom: 12px; }
+#feature-display-content p { font-size: 1.02rem; color: #3f4252; line-height: 1.6; }
+.explorer-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.feature-tile { font-family: var(--font-body); background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 20px 14px; text-align: center; cursor: pointer; transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s var(--ease), background .2s var(--ease); display: flex; flex-direction: column; align-items: center; gap: 9px; }
+.feature-tile .material-symbols-outlined { font-size: 28px; color: var(--bc-energy-blue); transition: color .2s var(--ease); }
+.feature-tile .tile-name { font-size: 0.82rem; font-weight: 600; color: var(--bc-navy); line-height: 1.25; transition: color .2s var(--ease); }
+.feature-tile:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--bc-energy-blue); }
+.feature-tile.active { background: var(--bc-navy); border-color: var(--bc-navy); }
+.feature-tile.active .material-symbols-outlined { color: var(--bc-green); }
+.feature-tile.active .tile-name { color: var(--bc-white); }
+
+/* Case studies */
+.case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.case-card { background: var(--bc-white); border: 1px solid var(--bc-rule); border-radius: var(--radius-md); padding: 32px 28px; display: flex; flex-direction: column; transition: transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease); }
+.case-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: rgba(0, 114, 206, 0.2); }
+.case-card .logo-wrap { height: 48px; margin-bottom: 22px; display: flex; align-items: center; }
+.case-card .case-logo { max-height: 44px; max-width: 180px; object-fit: contain; }
+.case-card .sector { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6b7280; margin-bottom: 10px; }
+.case-card .big-stat { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--bc-navy); margin-bottom: 18px; }
+.case-card .big-stat .accent { color: var(--bc-energy-blue); }
+.case-card p { font-size: 0.95rem; line-height: 1.55; color: #4b5563; flex-grow: 1; margin-bottom: 22px; }
+.case-card .case-link { font-weight: 600; font-size: 0.92rem; color: var(--bc-orange); display: inline-flex; align-items: center; gap: 6px; }
+.case-card .case-link:hover { color: #d65a00; }
+.case-card .case-link svg { width: 14px; height: 14px; transition: transform .2s var(--ease); }
+.case-card .case-link:hover svg { transform: translateX(3px); }
+
+/* Next steps */
+#next-steps { background: radial-gradient(700px 400px at 0% 0%, rgba(40, 226, 137, 0.08), transparent 60%), var(--bc-navy); color: var(--bc-white); text-align: left; }
+.next-steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 44px; }
+.next-step { padding: 32px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-md); transition: background .2s var(--ease), border-color .2s var(--ease); }
+.next-step:hover { background: rgba(255,255,255,0.07); border-color: rgba(40, 226, 137, 0.4); }
+.next-step .step-num { font-family: var(--font-heading); font-size: 2.2rem; font-weight: 800; color: var(--bc-green); letter-spacing: -0.03em; line-height: 1; margin-bottom: 16px; }
+.next-step h4 { color: var(--bc-white); font-size: 1.15rem; margin-bottom: 10px; }
+.next-step p { color: rgba(255,255,255,0.72); font-size: 0.94rem; line-height: 1.6; }
+.final-cta { text-align: center; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); }
+.final-cta p { color: rgba(255,255,255,0.7); margin-bottom: 16px; font-size: 0.95rem; }
+
+footer { background: #061629; color: rgba(255,255,255,0.55); padding: 32px 0; text-align: center; font-size: 0.85rem; }
+footer p { margin-bottom: 4px; }
+
+/* Responsive */
+@media (max-width: 980px) {
+  .split-grid { grid-template-columns: 1fr; }
+  .split-grid::before { display: none; }
+  .hub-header-row { grid-template-columns: 1fr; gap: 24px; }
+  .platform-explorer { grid-template-columns: 1fr; gap: 28px; }
+  .explorer-detail { position: static; min-height: 0; }
+  .ai-banner { flex-direction: column; text-align: center; gap: 16px; align-items: center; }
+  .case-grid { grid-template-columns: 1fr; }
+  .next-steps-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 700px) {
+  .psoblock { grid-template-columns: 1fr; gap: 16px; padding: 32px 0; }
+  .psoblock .num { font-size: 2.2rem; }
+  .explorer-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero-cta .btn { width: 100%; justify-content: center; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+}
+</style>
+</head>
+<body>
+<main>
+
+<!-- ================================================ 
+    HERO
+================================================ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-logos">
+      <img src="https://static.wixstatic.com/media/69e3e2_a1077eea48984de7a2ff4364293e79a6~mv2.jpg/v1/crop/x_96,y_53,w_471,h_464/fill/w_206,h_203,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Truecraft3_edited.jpg" alt="Truecraft" style="height: 52px; border-radius: 6px;">
+      <div class="divider"></div>
+      <img src="https://i.postimg.cc/ydbgqXFm/Big-Change-White.png" alt="BigChange">
+    </div>
+
+    <div class="hero-tagline">
+      <span class="dot"></span>
+      Proposal for Charlie Stuart
+    </div>
+
+    <h1>Stop the bleed. <span class="highlight">Unify operations.</span></h1>
+
+    <p class="hero-subhead">Charlie's mandate is clear: centralise three acquisitions into one London operations centre, fix the scheduling bottleneck, and replace a failing Jobber trial. This proposal maps out how BigChange replaces Simpro, Tradify, and paper with a best-in-class job management system designed specifically to support a blend of PPM and reactive workflows, while giving you complete managerial reporting capability across the entire group.</p>
+    
+    <div class="hero-cta">
+      <a href="#solutions" class="btn btn-green">See how we fix the bottleneck <span class="arrow">→</span></a>
+      <a href="#next-steps" class="btn btn-ghost">Thursday's Agenda</a>
+    </div>
+
+    <div class="video-frame">
+      <div class="ratio">
+        <iframe src="https://copilot.clari.com/guest/sharedCall/6a15bbde59ba6c66fb0f5c73?callId=98c8c955-aae0-4803-b32c-610b1f17744a&callTitle=BigChange%20Demonstration%20for%20Truecraft" allow="fullscreen" allowfullscreen></iframe>
+      </div>
+    </div>
+    <p class="video-caption">Recording of our initial discovery — consider reviewing before Thursday.</p>
+  </div>
+</section>
+
+<!-- ================================================ 
+    CURRENT vs FUTURE
+================================================ -->
+<section id="current-future" class="section-bg-light">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What we heard</div>
+      <h2>"Jobber is actually damaging the business right now."</h2>
+      <p class="lede">A fair summary of the current setup: running three distinct platforms (Simpro, Tradify, Paper/WhatsApp) across 34 engineers means zero synergy. The attempt to unify using Jobber is failing because it treats all resources the same. Side by side, here's what changes.</p>
+    </div>
+
+    <div class="split-grid">
+      <div class="state-card current">
+        <span class="state-label">Today — Disconnected & Blind</span>
+        <h3>How Truecraft runs now</h3>
+        <ul>
+          <li><strong>The Jobber Bleed.</strong> Jobber is a stepping-stone software that lacks the architecture to support true standardisation. It's "actually damaging the business".</li>
+          <li><strong>Blind Dispatching.</strong> Sending a residential tech to a commercial PPM job. Engineers arrive without the right certs, forcing them to turn around and call the office.</li>
+          <li><strong>Three disjointed workflows.</strong> Birmingham (Simpro), Bristol (Tradify), and Manchester (manual) operate in silos. Rolling them up is impossible.</li>
+          <li><strong>Wasted Travel & Capacity.</strong> Without dynamic, map-based scheduling, engineers are driving past reactive jobs or dealing with massive gaps in their diaries.</li>
+        </ul>
+      </div>
+      <div class="state-card future">
+        <span class="state-label">On BigChange</span>
+        <h3>How Truecraft would run</h3>
+        <ul>
+          <li><strong>Skill-Aware Dispatch.</strong> The system checks skills before allocating a job—if you try to send an unqualified engineer to a commercial gas safe job, the system will immediately prompt and warn you.</li>
+          <li><strong>AI Prep Sheets.</strong> The mobile app feeds engineers exact job context before they arrive, eliminating chaotic calls to the office.</li>
+          <li><strong>One Unified Rollup.</strong> Replace Simpro, Tradify, and paper with one system specifically designed to support the blended workflows of complex PPM and fast-paced reactive work.</li>
+          <li><strong>Automated Route Optimization.</strong> Let the system build the perfect schedule instantly. As Emilio noted, it's much easier for your team to "mark someone else's homework" than to build complex routes from scratch.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ 
+    PAIN → SOLUTION → OUTCOME
+================================================ -->
+<section id="solutions">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">What we'd solve first</div>
+      <h2>Pain by pain, here's exactly how BigChange handles it.</h2>
+      <p class="lede">Each bottleneck Charlie raised in the discovery, mapped to a specific BigChange capability and the outcome that follows. Not generic features. Outcomes.</p>
+    </div>
+
+    <div class="pso-list">
+      
+      <!-- BLOCK 1 -->
+      <div class="psoblock">
+        <div class="num">01</div>
+        <div class="psoblock-body">
+          <h3>The "half the battle" bottleneck: blind scheduling.</h3>
+          <p>Charlie said it outright: engineers arriving at PPM jobs without commercial certs or context, forced to turn around and call the office. It wastes fuel, crushes the first-time fix rate, and frustrates the client.</p>
+          <p>BigChange's smart scheduling auto-filters by skill set and location. If you drop a commercial gas job into a residential engineer's diary, the system immediately warns the scheduler. It instantly surfaces the closest, highest-rated tech with the correct, unexpired certifications.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            The right certs, the right equipment, the right tech — every single time.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 2 -->
+      <div class="psoblock">
+        <div class="num">02</div>
+        <div class="psoblock-body">
+          <h3>Stopping the Jobber bleed immediately.</h3>
+          <p>Jobber was meant to be the stop-gap, but it is fundamentally a stepping-stone software for micro-businesses. It's "actually damaging the business" because it lacks the nuance required to handle a multi-trade fleet.</p>
+          <p>Truecraft needs a future-proof system that adds tangible value and drives professional standardisation across the group. BigChange provides enterprise-grade resource constraints, hard-wired vehicle tracking, and automated job costing—the robust architecture you actually need to scale a 34-van national fleet.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Migrate directly to a final, scalable solution that protects your investment.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 3 -->
+      <div class="psoblock">
+        <div class="num">03</div>
+        <div class="psoblock-body">
+          <h3>Replacing Simpro, Tradify, and Paper with one operational hub.</h3>
+          <p>Birmingham's biggest complaint with Simpro is the scheduling. Tradify in Bristol is too light, and Manchester is running on paper and WhatsApp. You can't centralise operations in London when you're jumping between three screens.</p>
+          <p>BigChange replaces all three. We are the market leader in managing blended workflows of PPM and reactive works—handling the dense schedules that deep-finance tools like Simpro struggle with, while providing the overarching managerial reporting capability you need across all operations.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            One screen, one workflow, one highly efficient back-office team.
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOCK 4 -->
+      <div class="psoblock">
+        <div class="num">04</div>
+        <div class="psoblock-body">
+          <h3>Thursday's Focus: The Engineer App, AI & Commercials.</h3>
+          <p>We know Thursday at 4:00 PM BST is a critical session. We will prove the field experience directly.</p>
+          <p>We will dive deep into the Engineer App on Thursday, demonstrating how our in-built AI streamlines day-to-day operations and generates instant job context to stop constant call-backs. We will also discuss commercials, mapping out a custom package that takes full advantage of the promotions running alongside our recent AI launch.</p>
+          <div class="outcome">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Total clarity on the mobile workflow and the financial investment.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ 
+    PLATFORM FEATURES (INTERACTIVE GRID EXPLORER)
+================================================ -->
+<section id="platform-features">
+  <div class="container">
+    <div class="hub-header-row">
+      <div class="section-head">
+        <div class="eyebrow">One single platform</div>
+        <h2>Everything you need to centralise the rollup.</h2>
+        <p class="lede">BigChange is the strongest platform in the commercial field-service space, replacing disjointed legacy systems with one connected architecture. <strong>Click any capability to explore it.</strong></p>
+      </div>
+
+      <div class="ai-banner">
+        <div class="ai-icon">
+          <span class="material-symbols-outlined">bolt</span>
+        </div>
+        <div>
+          <h3 style="color: white; font-size: 1.25rem; margin-bottom: 6px;">Powered by Lightning AI</h3>
+          <p style="color: rgba(255,255,255,0.85); font-size: 0.92rem; line-height: 1.5;">
+            Backed by serious recent AI investment, BigChange makes AI the operating layer. Engineers get instant job prep sheets to stop them calling the office, and <strong>Just Ask</strong> turns plain-English questions into live management dashboards instantly.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="platform-explorer">
+      <div id="feature-display" class="explorer-detail">
+        <div id="feature-display-content"></div>
+      </div>
+      <div id="feature-grid" class="explorer-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ 
+    CASE STUDIES
+================================================ -->
+<section id="case-studies" class="section-bg-light">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Already running on BigChange</div>
+      <h2>Empirical Success: The BigChange Impact.</h2>
+      <p class="lede">See how we've transformed similar multi-site HVAC and FM operations making acquisitions.</p>
+    </div>
+
+    <div class="case-grid">
+      <!-- MHL Heating -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://mhl-group.co.uk/wp-content/uploads/2024/07/MHL-Logo-65pxh.png" alt="MHL Heating" class="case-logo">
+        </div>
+        <div class="sector">Heating & Gas Engineering</div>
+        <div class="big-stat"><span class="accent">National</span> Expansion</div>
+        <p>Scaled their operation nationally using BigChange to unify their field systems and provide real-time, overarching managerial reporting across the business.</p>
+        <a href="https://www.bigchange.com/success-stories/bigchange-gives-mhl-heating-engineers-the-optimum-route-to-national-expansion" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- NSERV -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://nserv.online/wp-content/uploads/2019/12/Nserv_logo_Navy_Retina-1.png" alt="NSERV" class="case-logo">
+        </div>
+        <div class="sector">Facilities Management Services</div>
+        <div class="big-stat"><span class="accent">Massive boost</span> in productivity.</div>
+        <p>Replaced fragmented workflows with BigChange to seamlessly manage a complex blend of planned maintenance and high-volume reactive callouts.</p>
+        <a href="https://www.bigchange.com/success-stories/bigchange-boosts-facilities-management-services-productivity-at-nserv" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+
+      <!-- Envirovent -->
+      <div class="case-card">
+        <div class="logo-wrap">
+          <img src="https://info.envirovent.com/hubfs/EnviroVent_LogoArtboard%201@8x.png" alt="Envirovent" class="case-logo">
+        </div>
+        <div class="sector">Ventilation & HVAC</div>
+        <div class="big-stat"><span class="accent">Eliminated</span> wasted travel.</div>
+        <p>Used BigChange's automated communications and skill-aware scheduling to ensure the right engineer gets to the right site, drastically reducing no-access visits.</p>
+        <a href="https://www.bigchange.com/success-stories/envirovent-reduces-no-access-visits-with-bigchange" target="_blank" rel="noopener" class="case-link">
+          Read the full story
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================ 
+    NEXT STEPS
+================================================ -->
+<section id="next-steps">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">From here</div>
+      <h2 style="color: var(--bc-white);">Thursday's Agenda & Next Steps.</h2>
+    </div>
+
+    <div class="next-steps-grid">
+      <div class="next-step">
+        <div class="step-num">01</div>
+        <h4>Engineer App & AI Deep Dive.</h4>
+        <p>Thursday at 4:00 PM BST. Review the mobile application and see how in-built AI streamlines the engineer's day-to-day operations and stops call-backs.</p>
+      </div>
+      
+      <div class="next-step">
+        <div class="step-num">02</div>
+        <h4>Commercial Review.</h4>
+        <p>Emilio will present a customised pricing model and discuss the exclusive promotions we have running alongside our new AI launch.</p>
+      </div>
+      
+      <div class="next-step">
+        <div class="step-num">03</div>
+        <h4>Rollout Plan.</h4>
+        <p>Finalise the implementation plan and training strategy to get the London operational centre stood up quickly.</p>
+      </div>
+    </div>
+
+    <div class="final-cta">
+      <p>Questions before Thursday? Reach Emilio direct.</p>
+      <a href="mailto:emilio.lavia@bigchange.com" class="btn btn-green">Email Emilio →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built for Truecraft · Charlie Stuart.</p>
+    <p>&copy; 2026 BigChange · Part of Simpro Group.</p>
+  </div>
+</footer>
+
+</main>
+
+<!-- ============================================================ 
+    INTERACTIVE FEATURE EXPLORER 
+============================================================ -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const grid = document.getElementById('feature-grid');
+  const content = document.getElementById('feature-display-content');
+  if (!grid || !content) return;
+
+  const features = [
+    { name: 'Smart Scheduling', icon: 'event_available', desc: 'The core solution to your bottleneck. A drag-and-drop diary across all 3 regions with an assistant that physically blocks you from sending engineers without the right commercial certifications.' },
+    { name: 'Mobile App & AI', icon: 'smartphone', desc: 'Engineers run jobs from their mobiles — job sheets, stamped photos, and signatures. Lightning AI generates instant prep-sheets so they arrive knowing exactly what to do.' },
+    { name: 'Live Tracking & Fleet', icon: 'pin_drop', desc: 'Hard-wired vehicle trackers fitted as standard. Drives get costed automatically against the job, and the live map lets you dynamically dispatch reactive work to the closest van.' },
+    { name: 'Sage 50 Integration', icon: 'sync', desc: 'Truecraft uses Sage 50. BigChange syncs quotes and invoices directly into Sage in real-time, meaning operations and finance stay in step and nothing is re-keyed.' },
+    { name: 'Reporting & Just Ask', icon: 'monitoring', desc: 'Ask plain-English questions of your own data and get instant dashboards. Know your margins across Birmingham, Bristol, and Manchester without exporting to Excel.' },
+    { name: 'Call Handling & CRM', icon: 'support_agent', desc: 'Every customer, site and contact in one place. See every job and all the finances for a whole commercial group or a single address instantly.' },
+    { name: 'Quoting & Pipeline', icon: 'trending_up', desc: 'Flow from enquiry to quote to job in one thread. Send quotes from BigChange and have an accepted quote turn straight into a scheduled job.' },
+    { name: 'Health & Safety', icon: 'health_and_safety', desc: 'Dynamic risk assessments built directly into the mobile app and required before work can start, stored against the job with a full audit trail.' },
+    { name: 'Stock & Assets', icon: 'inventory', desc: 'Track stock and equipment from stores to van to site, with service schedules and site assets (like commercial HVAC units) available to engineers on the road.' }
+  ];
+
+  function render(f) {
+    content.style.opacity = 0;
+    setTimeout(() => {
+      content.innerHTML =
+        '<div class="detail-icon"><span class="material-symbols-outlined">' + f.icon + '</span></div>' +
+        '<h3>' + f.name + '</h3>' +
+        '<p>' + f.desc + '</p>';
+      content.style.opacity = 1;
+    }, 180);
+  }
+
+  features.forEach((f, i) => {
+    const tile = document.createElement('button');
+    tile.type = 'button';
+    tile.className = 'feature-tile' + (i === 0 ? ' active' : '');
+    tile.innerHTML =
+      '<span class="material-symbols-outlined">' + f.icon + '</span>' +
+      '<span class="tile-name">' + f.name + '</span>';
+    
+    tile.addEventListener('click', () => {
+      grid.querySelectorAll('.feature-tile').forEach(t => t.classList.remove('active'));
+      tile.classList.add('active');
+      render(f);
+    });
+    grid.appendChild(tile);
+  });
+
+  const first = features[0];
+  content.innerHTML =
+    '<div class="detail-icon"><span class="material-symbols-outlined">' + first.icon + '</span></div>' +
+    '<h3>' + first.name + '</h3>' +
+    '<p>' + first.desc + '</p>';
+});
+</script>
+
+<!-- Reveal animations -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const revealEls = document.querySelectorAll('.section-head, .psoblock, .case-card, .state-card, .support-card, .next-step, .platform-explorer, .ai-banner');
+  revealEls.forEach(el => el.classList.add('reveal'));
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => observer.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in-view'));
+  }
+});
+</script>
+
+</body>
+</html>
